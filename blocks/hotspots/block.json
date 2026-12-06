@@ -1,0 +1,16 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "spotthemes/hotspots",
+	"title": "Image hotspots",
+	"category": "media",
+	"icon": "marker",
+	"description": "Show an image with clickable dots.",
+	"keywords": [ "hotspot", "image", "dots", "tooltip" ],
+	"textdomain": "spotthemes-image-hotspots",
+	"attributes": {
+		"id": { "type": "number", "default": 0 }
+	},
+	"supports": { "html": false, "align": [ "wide", "full" ] },
+	"editorScript": "spotthemes-hs-block"
+}

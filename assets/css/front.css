@@ -1,0 +1,54 @@
+/* SpotThemes Image Hotspots. Every rule is scoped under .spotthemes-hs. */
+@font-face{font-family:"SpotThemes Geist";src:url(../fonts/Geist-Variable.woff2) format("woff2");font-weight:100 900;font-display:swap}
+
+.spotthemes-hs{--card:#fdfdfc;--line:#00000014;--ink:#222;--soft:#4a4a4a;--ghost:#6f6f6c;--up:#1f8a4c;
+ --sans:"SpotThemes Geist",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+ position:relative;display:block;margin:0 0 1.5em;padding:0;max-width:100%;font-family:var(--sans);font-size:14px;line-height:1.5;color:var(--ink);-webkit-font-smoothing:antialiased;text-align:start}
+.spotthemes-hs.spotthemes-tf{--sans:inherit}
+.spotthemes-hs *,.spotthemes-hs *::before,.spotthemes-hs *::after{box-sizing:border-box}
+
+.spotthemes-hs .spotthemes-hs-stage{position:relative;display:block}
+.spotthemes-hs .spotthemes-hs-pic{position:relative;display:block;line-height:0}
+.spotthemes-hs .spotthemes-hs-img{display:block;width:100%;height:auto;max-width:100%;border-radius:12px;margin:0}
+
+/* Style "light" (design 01): white dot, ink center, soft halo */
+.spotthemes-hs .spotthemes-hs-dot{position:absolute;z-index:2;width:24px;height:24px;margin:0;padding:0;border:0;border-radius:50%;transform:translate(-50%,-50%);background:var(--card);
+ box-shadow:0 0 0 6px color-mix(in oklab,var(--card) 45%,transparent),0 4px 10px rgba(0,0,0,.18);cursor:pointer;text-decoration:none;line-height:1;transition:box-shadow .15s}
+.spotthemes-hs .spotthemes-hs-dot::after{content:"";position:absolute;inset:8px;border-radius:50%;background:var(--ink);transition:background .15s}
+.spotthemes-hs .spotthemes-hs-dot:hover,.spotthemes-hs .spotthemes-hs-dot.is-on{box-shadow:0 0 0 9px color-mix(in oklab,var(--card) 55%,transparent),0 4px 12px rgba(0,0,0,.25)}
+.spotthemes-hs .spotthemes-hs-dot.is-on::after{background:var(--up)}
+.spotthemes-hs .spotthemes-hs-dot:focus{outline:none}
+.spotthemes-hs .spotthemes-hs-dot:focus-visible{outline:2px solid var(--ink);outline-offset:6px}
+.spotthemes-hs .spotthemes-hs-n{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* Card: title, text, link */
+.spotthemes-hs .spotthemes-hs-card{position:absolute;z-index:5;width:292px;max-width:calc(100% - 16px);background:var(--card);color:var(--ink);border-radius:18px;padding:14px 16px;line-height:1.4;
+ box-shadow:0 0 0 1px rgba(0,0,0,.05),0 1px 1px rgba(0,0,0,.04),0 10px 24px -10px rgba(0,0,0,.18),0 34px 60px -34px rgba(0,0,0,.3)}
+.spotthemes-hs .spotthemes-hs-card[hidden]{display:none}
+.spotthemes-hs .spotthemes-hs-h{font-size:17px;font-weight:500;letter-spacing:-.02em;line-height:1.2;margin:0}
+.spotthemes-hs .spotthemes-hs-m{font-size:13.5px;line-height:1.45;color:var(--soft);margin-top:4px}
+.spotthemes-hs .spotthemes-hs-m p{margin:0 0 .4em}.spotthemes-hs .spotthemes-hs-m p:last-child{margin:0}
+.spotthemes-hs .spotthemes-hs-m img{max-width:100%;height:auto;border-radius:8px;margin:6px 0}
+.spotthemes-hs .spotthemes-hs-go{display:inline-flex;align-items:center;gap:4px;margin-top:10px;font-size:13px;font-weight:500;color:var(--ink);text-decoration:none;border:0}
+.spotthemes-hs .spotthemes-hs-go span{transition:transform .15s}.spotthemes-hs .spotthemes-hs-go:hover span{transform:translateX(2px)}
+.spotthemes-hs .spotthemes-hs-go:focus-visible{outline:2px solid var(--ink);outline-offset:2px;border-radius:4px}
+/* Close button: keyboard and screen readers only (tap outside or Esc also closes) */
+.spotthemes-hs .spotthemes-hs-x{position:absolute;right:6px;top:6px;width:24px;height:24px;margin:0;padding:0;border:0;border-radius:50%;background:var(--card);display:grid;place-items:center;font-size:16px;line-height:1;color:var(--ghost);cursor:pointer;box-shadow:none;min-height:0;opacity:0;pointer-events:none}
+.spotthemes-hs .spotthemes-hs-x:focus-visible{opacity:1;pointer-events:auto;outline:2px solid var(--ink);outline-offset:2px}
+
+/* Themes underline links with strong selectors (e.g. Storefront .entry-content a:not(.button)). */
+.spotthemes-hs a,.spotthemes-hs a:hover,.spotthemes-hs a:focus{text-decoration:none!important}
+
+/* List: shown without JS, hidden once the script is ready */
+.spotthemes-hs .spotthemes-hs-list{margin:14px 0 0;padding:0 0 0 1.6em;list-style:decimal}
+.spotthemes-hs .spotthemes-hs-item{padding:10px 0;border-top:1px solid var(--line)}
+.spotthemes-hs.is-ready .spotthemes-hs-list{display:none}
+
+.spotthemes-hs-note{font-family:ui-monospace,monospace;font-size:12px;opacity:.7}
+
+@media (max-width:640px){
+ .spotthemes-hs .spotthemes-hs-dot{width:18px;height:18px}
+ .spotthemes-hs .spotthemes-hs-dot::after{inset:6px}
+ .spotthemes-hs .spotthemes-hs-card{position:relative;left:auto!important;top:auto!important;width:auto;max-width:none;margin-top:12px;box-shadow:0 0 0 1px var(--line);border-radius:16px}
+}
+@media (prefers-reduced-motion:reduce){.spotthemes-hs .spotthemes-hs-dot,.spotthemes-hs .spotthemes-hs-dot::after{transition:none}}
