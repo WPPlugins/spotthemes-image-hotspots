@@ -4,7 +4,7 @@ Tags: image hotspot, hotspot, image map, interactive image, floor plan
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -103,6 +103,10 @@ Post in the support forum here, or email support@spotthemes.com.
 Fonts: Geist and Geist Mono (SIL Open Font License 1.1, see assets/fonts/OFL.txt).
 
 == Changelog ==
+
+= 1.0.1 =
+* A small Pro info box on the hotspot edit screen, with a "Hide this box" link (remembered per user). Shown only on this plugin's screen and never while Pro is active.
+* Links to spotthemes.com say they came from the plugin (utm labels). Nothing is sent from your site.
 
 = 1.0.0 =
 * First release.

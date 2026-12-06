@@ -25,6 +25,7 @@ function spotthemes_hs_uninstall_site() {
 		wp_delete_post( $id, true );
 	}
 	delete_option( 'spotthemes_hs_settings' );
+	delete_metadata( 'user', 0, 'spotthemes_hs_hide_pro', '', true );
 }
 
 if ( is_multisite() ) {

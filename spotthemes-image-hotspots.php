@@ -3,7 +3,7 @@
  * Plugin Name:       SpotThemes Image Hotspots
  * Plugin URI:        https://spotthemes.com/hotspots/?ref=wporg
  * Description:       Clickable dots on any image with clean popups. Product features, rooms, team photos.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Requires at least: 6.5
  * Requires PHP:      7.4
  * Author:            SpotThemes
@@ -17,7 +17,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'SPOTTHEMES_HS_VERSION', '1.0.0' );
+define( 'SPOTTHEMES_HS_VERSION', '1.0.1' );
 define( 'SPOTTHEMES_HS_FILE', __FILE__ );
 define( 'SPOTTHEMES_HS_DIR', plugin_dir_path( __FILE__ ) );
 define( 'SPOTTHEMES_HS_URL', plugin_dir_url( __FILE__ ) );
